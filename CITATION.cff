@@ -9,10 +9,11 @@ version: 1.0.0
 date-released: 2026-07-06
 url: "https://github.com/kushagra77/OpenMantaClaus"
 preferred-citation:
-  type: generic
+  type: article
   authors:
   - family-names: "Javeri"
     given-names: "Kushagra"
-  title: "OpenMantaClaus: Design and Field-Testing of a Low-Cost AUV Stack"
+  title: "MantaClaus: Low-Cost Monocular SLAM and Composite Potential Field Navigation for Autonomous Underwater Vehicles in Competition Environments"
   year: 2026
-  notes: "Pending publication / research draft."
+  url: "https://github.com/kushagra77/OpenMantaClaus/blob/main/docs/paper/paper.pdf"
+  notes: "Technical paper available in docs/paper/paper.pdf (ACRA 2026 target manuscript)."

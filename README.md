@@ -6,6 +6,9 @@ OpenMantaClaus is designed to be the cheapest open-source AUV out there (~2500AU
 
 The hardware stack uses a 5-thruster configuration to serve as an accessible, low-cost entry into autonomous underwater robotics. The software stack combines mission orchestration, monocular perception, bearing-only EKF SLAM, and task execution, with integrated YOLO datasets and models for robust visual tracking.
 
+> [!TIP]
+> **Paper available:** Read the technical paper at [`docs/paper/paper.pdf`](docs/paper/paper.pdf) (*MantaClaus: Low-Cost Monocular SLAM and Composite Potential Field Navigation for Autonomous Underwater Vehicles in Competition Environments*). See [Paper & Citation](#paper) below for details and BibTeX.
+
 ## Purpose
 
 The robot is designed to execute the competition mission pipeline end to end: the `brain` node selects the mission sequence, `cv` detects visual targets, `ekfslam` filters and associates observations, and `tasks` converts those observations into RC override commands.
@@ -166,8 +169,31 @@ ros2 launch manta_bringup qual.launch.py
 
 ## Documentation
 
-- Architecture: [docs/architecture.md](docs/architecture.md)
-- Package docs: `src/*/README.md`
+- **Technical Paper:** [docs/paper/paper.pdf](docs/paper/paper.pdf)
+- **Architecture:** [docs/architecture.md](docs/architecture.md)
+- **Package docs:** `src/*/README.md`
+
+## Paper
+
+The accompanying technical paper describing the system design, state estimation, and pool-trial evaluation is available in this repository at [`docs/paper/paper.pdf`](docs/paper/paper.pdf):
+
+- **Title:** *MantaClaus: Low-Cost Monocular SLAM and Composite Potential Field Navigation for Autonomous Underwater Vehicles in Competition Environments*
+- **Author:** Kushagra Javeri (School of Mechanical and Manufacturing Engineering, UNSW Sydney)
+- **Overview:** Details the bearing-only EKF SLAM with single-clone delayed-state visual-latency compensation, composite elliptical potential field (CEPF) steering, quantized YOLO26 perception on a Raspberry Pi 4B, and task-level pool trial results from SAUVC 2026.
+
+### Citation
+
+If you use OpenMantaClaus or its algorithms in your research or competition work, please cite the paper (also see [CITATION.cff](CITATION.cff)):
+
+```bibtex
+@misc{javeri2026mantaclaus,
+  title        = {MantaClaus: Low-Cost Monocular SLAM and Composite Potential Field Navigation for Autonomous Underwater Vehicles in Competition Environments},
+  author       = {Javeri, Kushagra},
+  year         = {2026},
+  howpublished = {\url{https://github.com/kushagra77/OpenMantaClaus/blob/main/docs/paper/paper.pdf}},
+  note         = {OpenMantaClaus technical paper (ACRA 2026 target manuscript)}
+}
+```
 
 ## Potential Contributions
 
